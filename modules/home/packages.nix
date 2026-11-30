@@ -5,7 +5,6 @@
     bat
     bottom
     cargo
-    colima
     difftastic
     eza
     fzf

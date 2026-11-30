@@ -2,6 +2,7 @@
 {
   imports = [
     ./packages.nix
+    ./colima.nix
     ./shell.nix
     ./git.nix
     ./starship.nix
