@@ -192,7 +192,6 @@ printf 'Applying the %s Nix configuration. This may take several minutes.\n' "$p
 NIX_CONFIG='experimental-features = nix-command flakes' \
   nix build --no-link "$repo_dir#darwinConfigurations.$profile.system"
 backup_shell_files
-bash "$repo_dir/scripts/prepare-home-manager.sh"
 sudo env NIX_CONFIG='experimental-features = nix-command flakes' \
   "$nix_bin" run github:nix-darwin/nix-darwin/master#darwin-rebuild -- \
   switch --flake "$repo_dir#$profile"

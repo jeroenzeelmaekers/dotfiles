@@ -58,13 +58,6 @@ nix flake check
 nix build .#darwinConfigurations.personal.system
 ```
 
-On first activation, if existing `~/.config` dotfiles are symlinks into this
-repository, run the migration helper after the build:
-
-```sh
-./scripts/prepare-home-manager.sh
-```
-
 Then activate the system:
 
 ```sh
