@@ -19,6 +19,7 @@
     "netnewswire"
     "openlogi"
     "claude-code"
+    "tailscale-app"
     "anomalyco/tap/spaceman"
   ];
 
