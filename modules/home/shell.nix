@@ -57,10 +57,13 @@
         /usr/local/bin
       )
 
-      rex_cli="/Applications/Rex Beta.app/Contents/Helpers/Rex Server.rex/Contents/MacOS"
-      if [[ -x "$rex_cli/rex" ]]; then
-        path=("$rex_cli" $path)
-      fi
+      for rex_app in "/Applications/Rex.app" "/Applications/Rex Beta.app"; do
+        rex_cli="$rex_app/Contents/Helpers/Rex Server.rex/Contents/MacOS"
+        if [[ -x "$rex_cli/rex" ]]; then
+          path=("$rex_cli" $path)
+          break
+        fi
+      done
     '';
 
   };
