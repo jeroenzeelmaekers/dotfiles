@@ -1,4 +1,4 @@
-{ lib, pkgs, ... }:
+{ pkgs, ... }:
 {
   nix.package = pkgs.nixVersions.stable;
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
@@ -40,10 +40,6 @@
     };
 
   };
-
-  system.activationScripts.postActivation.text = lib.mkAfter ''
-    /usr/bin/mdutil -a -i off
-  '';
 
   homebrew = {
     enable = true;
