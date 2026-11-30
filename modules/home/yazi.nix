@@ -10,9 +10,18 @@
         "for" = "unix";
       }
     ];
-    theme.flavor = {
-      dark = "rose-pine";
-      light = "rose-pine-dawn";
+    theme = {
+      flavor = {
+        dark = "rose-pine";
+        light = "rose-pine-dawn";
+      };
+      # Transparent background: theme.toml overrides the flavor's solid bg
+      app.overall = {
+        bg = "reset";
+      };
+      status.overall = {
+        bg = "reset";
+      };
     };
     flavors = {
       rose-pine = ../../assets/yazi/flavors/rose-pine.yazi;
