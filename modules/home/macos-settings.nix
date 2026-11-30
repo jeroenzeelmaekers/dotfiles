@@ -66,7 +66,7 @@
         menuBar.clock = {
           displayTheTimeWithSeconds = false;
           showAmPm = false;
-          showDate = false;
+          showDate = true;
           showTheDayOfTheWeek = false;
           style = "Digital";
         };
