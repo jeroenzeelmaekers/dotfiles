@@ -12,6 +12,7 @@
     ./neovim.nix
     ./rex.nix
     ./opencode.nix
+    ./claude.nix
     ./macos-settings.nix
   ];
 
