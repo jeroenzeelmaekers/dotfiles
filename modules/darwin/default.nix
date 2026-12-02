@@ -65,5 +65,12 @@
     zsh-completions
   ];
 
+  fonts.packages = [
+    (pkgs.runCommand "custom-fonts" { } ''
+      mkdir -p $out/share/fonts/truetype
+      cp ${../../assets/fonts}/*.ttf $out/share/fonts/truetype/
+    '')
+  ];
+
   programs.zsh.enable = true;
 }
