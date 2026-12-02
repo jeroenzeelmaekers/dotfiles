@@ -14,11 +14,11 @@
             automaticallyHideAndShowTheDock.enabled = true;
             magnification = {
               enabled = true;
-              size = 76;
+              size = 58;
             };
             showIndicatorsForOpenApplications = false;
             showSuggestedAndRecentAppsInDock = false;
-            size = 58;
+            size = 48;
           };
 
           missionControl = {
