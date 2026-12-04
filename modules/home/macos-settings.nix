@@ -87,7 +87,7 @@
           };
         };
 
-        wallpaper.photo = ../../assets/wallpapers/wallpaper.jpg;
+        wallpaper.photo = ../../assets/wallpapers/006.jpg;
       };
 
       finder = {
