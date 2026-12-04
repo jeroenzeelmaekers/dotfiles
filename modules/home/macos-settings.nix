@@ -87,7 +87,11 @@
           };
         };
 
-        wallpaper.photo = ../../assets/wallpapers/006.jpg;
+        wallpaper.photos = {
+          path = ../../assets/wallpapers;
+          shuffle = "Every Hour";
+          randomly = false;
+        };
       };
 
       finder = {
