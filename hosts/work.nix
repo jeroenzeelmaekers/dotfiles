@@ -21,6 +21,7 @@
     "claude-code"
     "tailscale-app"
     "anomalyco/tap/spaceman"
+    "rex-app"
   ];
 
   homebrew.taps = [

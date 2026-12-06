@@ -48,6 +48,7 @@
     "openlogi"
     "claude-code"
     "anomalyco/tap/spaceman"
+    "rex-app"
   ];
   homebrew.taps = [
     { name = "anomalyco/tap"; trusted = true; }
