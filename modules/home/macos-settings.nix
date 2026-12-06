@@ -90,7 +90,7 @@
         wallpaper.photos = {
           path = ../../assets/wallpapers;
           shuffle = "Every Hour";
-          randomly = false;
+          randomly = true;
         };
       };
 
