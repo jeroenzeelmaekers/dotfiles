@@ -14,6 +14,7 @@
     ./opencode.nix
     ./claude.nix
     ./macos-settings.nix
+    ./wallpaper.nix
   ];
 
   xdg.enable = true;

@@ -86,12 +86,6 @@
             zoomInOrOut = true;
           };
         };
-
-        wallpaper.photos = {
-          path = ../../assets/wallpapers;
-          shuffle = "Every Hour";
-          randomly = true;
-        };
       };
 
       finder = {
