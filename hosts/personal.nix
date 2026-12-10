@@ -81,8 +81,8 @@
       ];
 
       home.activation.setDefaultBrowser = lib.hm.dag.entryAfter [ "installPackages" ] ''
-        ${pkgs.duti}/bin/duti -s net.imput.helium http all
-        ${pkgs.duti}/bin/duti -s net.imput.helium https all
+        run ${pkgs.duti}/bin/duti -s net.imput.helium http || warnEcho "Failed to set default http handler"
+        run ${pkgs.duti}/bin/duti -s net.imput.helium https || warnEcho "Failed to set default https handler"
       '';
 
       home = {
