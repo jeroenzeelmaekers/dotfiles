@@ -1,5 +1,5 @@
 {
-  "model": "opus",
+  "model": "fable",
   "hooks": {
     "SessionStart": [
       {
@@ -30,13 +30,21 @@
   "enableWorkflows": false,
   "enabledPlugins": {
     "mattpocock-skills@claude-plugins-official": true,
-    "modern-web-guidance@googlechrome": true
+    "modern-web-guidance@googlechrome": true,
+    "mobbin@mobbin": true,
+    "rust-analyzer-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "googlechrome": {
       "source": {
         "source": "github",
         "repo": "GoogleChrome/modern-web-guidance"
+      }
+    },
+    "mobbin": {
+      "source": {
+        "source": "github",
+        "repo": "mobbin/skills"
       }
     }
   },
