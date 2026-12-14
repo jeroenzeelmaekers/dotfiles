@@ -59,6 +59,7 @@
     "xcodes"
     "anomalyco/tap/opencode-v2"
     "fastfetch"
+    "gh"
   ];
 
   homebrew.masApps = {
