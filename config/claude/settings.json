@@ -1,5 +1,5 @@
 {
-  "model": "fable",
+  "model": "opus",
   "hooks": {
     "SessionStart": [
       {
@@ -32,7 +32,8 @@
     "mattpocock-skills@claude-plugins-official": true,
     "modern-web-guidance@googlechrome": true,
     "mobbin@mobbin": true,
-    "rust-analyzer-lsp@claude-plugins-official": true
+    "rust-analyzer-lsp@claude-plugins-official": true,
+    "swift-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "googlechrome": {
@@ -46,6 +47,11 @@
         "source": "github",
         "repo": "mobbin/skills"
       }
+    }
+  },
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
     }
   },
   "theme": "auto"
