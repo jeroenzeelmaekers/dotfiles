@@ -11,7 +11,6 @@
     "1password"
     "cleanshot"
     "figma"
-    "pixelsnap"
     "rapidapi"
     "tableplus"
     "spotify"

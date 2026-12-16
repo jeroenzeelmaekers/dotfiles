@@ -35,7 +35,6 @@
     "discord"
     "figma"
     "helium-browser"
-    "pixelsnap"
     "protonvpn"
     "rapidapi"
     "skim"
