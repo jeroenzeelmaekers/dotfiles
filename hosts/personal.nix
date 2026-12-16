@@ -52,7 +52,6 @@
   ];
   homebrew.taps = [
     { name = "anomalyco/tap"; trusted = true; }
-    { name = "abue-ammar/tinycast"; trusted = true; }
   ];
 
   homebrew.brews = [
