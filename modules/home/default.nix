@@ -5,6 +5,7 @@
     ./colima.nix
     ./shell.nix
     ./git.nix
+    ./ssh.nix
     ./starship.nix
     ./bat.nix
     ./lazygit.nix
@@ -14,6 +15,7 @@
     ./opencode.nix
     ./claude.nix
     ./macos-settings.nix
+    ./app-settings.nix
     ./wallpaper.nix
   ];
 

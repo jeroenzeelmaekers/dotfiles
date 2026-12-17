@@ -2,24 +2,16 @@
 {
   home.packages = with pkgs; [
     aria2
-    bat
-    bottom
     cargo
     difftastic
-    eza
-    fzf
+    docker-client
     jq
-    lazydocker
-    lazygit
     nodejs
     ruby
     resvg
-    ripgrep
     rustc
-    starship
-    yazi
+    tree-sitter
     worktrunk
-    zoxide
     wget
     (writeShellApplication {
       name = "device-hub";

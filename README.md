@@ -46,6 +46,19 @@ less bootstrap.sh
 bash bootstrap.sh personal
 ```
 
+## Git signing key
+
+Commits are signed with an SSH key from 1Password. The public key is not stored
+in this repository. After the first activation, set it once per machine:
+
+```sh
+git config --file ~/.config/git/local user.signingkey "<public key>"
+```
+
+Copy the public key from the SSH key item in 1Password. Git reads
+`~/.config/git/local` through an include in `modules/home/git.nix`. Until the
+key is set, commits fail because signing is enabled.
+
 ## Manual use
 
 If Nix and Homebrew are already installed, make sure the flake files are

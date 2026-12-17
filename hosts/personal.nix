@@ -54,10 +54,7 @@
   ];
 
   homebrew.brews = [
-    "xcodes"
     "anomalyco/tap/opencode-v2"
-    "fastfetch"
-    "gh"
   ];
 
   homebrew.masApps = {
@@ -84,11 +81,13 @@
       '';
 
       home = {
-        packages = [ pkgs.duti ];
+        packages = [ pkgs.duti pkgs.xcodes ];
         username = "jeroen";
         homeDirectory = "/Users/jeroen";
         stateVersion = "26.05";
       };
+
+      programs.fastfetch.enable = true;
 
       programs.starship.settings.hostname.format = "[mac-mini]($style) in ";
     };

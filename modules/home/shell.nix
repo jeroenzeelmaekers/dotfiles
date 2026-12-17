@@ -3,7 +3,12 @@
   programs.zsh = {
     enable = true;
     enableCompletion = true;
-    autosuggestion.enable = true;
+    autosuggestion = {
+      enable = true;
+      highlight = "fg=#666666";
+      strategy = [ "history" "completion" ];
+    };
+    historySubstringSearch.enable = true;
     syntaxHighlighting.enable = true;
     setOptions = [ "HIST_REDUCE_BLANKS" ];
     history = {
@@ -39,14 +44,31 @@
     ];
 
     shellAliases = {
-      ls = "eza --color=always";
       cat = "bat";
       vim = "nvim";
       lg = "lazygit";
       ld = "lazydocker";
       lq = "lazysql";
       oc = "opencode";
+      gr = "git restore .";
+      gs = "git status";
+      gd = "git diff";
+      gaa = "git add .";
+      ga = "git add";
+      gc = "git commit";
+      gp = "git push";
+      gpu = "git pull";
+      gco = "git checkout";
+      gb = "git branch";
     };
+
+    # zsh-vi-mode rebinds keys on init, so restore the arrow-key history search afterwards
+    initContent = ''
+      zvm_after_init_commands+=(
+        "bindkey '^[[A' history-substring-search-up"
+        "bindkey '^[[B' history-substring-search-down"
+      )
+    '';
 
     envExtra = ''
       typeset -U path
@@ -66,6 +88,25 @@
       done
     '';
 
+  };
+
+  programs.eza = {
+    enable = true;
+    enableZshIntegration = true;
+    extraOptions = [ "--color=always" ];
+  };
+
+  programs.ripgrep.enable = true;
+  programs.bottom.enable = true;
+  programs.lazydocker.enable = true;
+  programs.lazysql.enable = true;
+
+  programs.gh = {
+    enable = true;
+    settings = {
+      git_protocol = "https";
+      aliases.co = "pr checkout";
+    };
   };
 
   programs.fzf = {

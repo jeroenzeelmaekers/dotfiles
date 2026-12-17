@@ -24,7 +24,10 @@
   system.defaults = {
     NSGlobalDomain = {
       ApplePressAndHoldEnabled = false;
+      "com.apple.trackpad.scaling" = 2.5;
     };
+
+    ".GlobalPreferences"."com.apple.mouse.scaling" = 0.875;
 
     dock = {
       persistent-apps = [ ];
@@ -33,6 +36,32 @@
 
     finder = {
       FXPreferredViewStyle = "icnv";
+      FXDefaultSearchScope = "SCcf";
+      FXRemoveOldTrashItems = true;
+      NewWindowTarget = "Home";
+      ShowExternalHardDrivesOnDesktop = true;
+      ShowHardDrivesOnDesktop = false;
+      ShowRemovableMediaOnDesktop = true;
+    };
+
+    desktopservices = {
+      DSDontWriteNetworkStores = true;
+      DSDontWriteUSBStores = true;
+    };
+
+    screencapture = {
+      location = "~/Pictures/Screenshots";
+      target = "file";
+    };
+
+    trackpad = {
+      Clicking = true;
+      TrackpadRightClick = true;
+    };
+
+    WindowManager = {
+      EnableTilingByEdgeDrag = true;
+      EnableTiledWindowMargins = false;
     };
 
     loginwindow = {
@@ -50,17 +79,13 @@
     };
 
     brews = [
-      "docker"
       "mole"
-      "tree-sitter-cli"
     ];
 
     global.autoUpdate = false;
   };
 
   environment.systemPackages = with pkgs; [
-    git
-    neovim
     zsh
     zsh-completions
   ];
@@ -71,6 +96,8 @@
       cp ${../../assets/fonts}/*.ttf $out/share/fonts/truetype/
     '')
   ];
+
+  security.pam.services.sudo_local.touchIdAuth = true;
 
   programs.zsh.enable = true;
 }

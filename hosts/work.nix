@@ -29,7 +29,6 @@
 
   homebrew.brews = [
     "anomalyco/tap/opencode-v2"
-    "gh"
   ];
 
   homebrew.masApps = {
